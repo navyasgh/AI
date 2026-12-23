@@ -5,6 +5,7 @@ wrt to the weights of a neural network. We can iteratively tune the weights of t
 to minimize the loss function and improve the accuracy of a network.
 from micrograd.engine import Value
 
+```
 a = Value(-4.0)
 b = Value(2.0)
 c = a + b
@@ -21,4 +22,4 @@ print(f'{g.data:.4f}') # prints 24.7041, the outcome of this forward pass
 g.backward()
 print(f'{a.grad:.4f}') # prints 138.8338, i.e. the numerical value of dg/da
 print(f'{b.grad:.4f}') # prints 645.5773, i.e. the numerical value of dg/db
-
+```
