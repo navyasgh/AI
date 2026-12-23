@@ -23,3 +23,5 @@ g.backward()
 print(f'{a.grad:.4f}') # prints 138.8338, i.e. the numerical value of dg/da
 print(f'{b.grad:.4f}') # prints 645.5773, i.e. the numerical value of dg/db
 ```
+
+Here we are building a mathematical expression that has 2 inputs a and b which are -4.0 and 2.0 respectively wrapped in value object that we are going to build as a part of micrograd.
